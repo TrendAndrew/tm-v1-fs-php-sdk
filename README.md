@@ -61,13 +61,13 @@ See [Trend Vision One Setup](#trend-vision-one-setup) for detailed instructions.
 ### Using Composer (Recommended)
 
 ```bash
-composer require trendandrew/filesecurity-sdk
+composer require trendandrew/file-security-sdk
 ```
 
 After installing the Composer package, install the Node.js dependencies:
 
 ```bash
-cd vendor/trendandrew/filesecurity-sdk/service
+cd vendor/trendandrew/file-security-sdk/service
 npm install
 ```
 

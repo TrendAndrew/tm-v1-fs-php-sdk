@@ -1,5 +1,5 @@
 {
-    "name": "trendandrew/filesecurity-sdk",
+    "name": "trendandrew/file-security-sdk",
     "description": "Trend Micro Vision One File Security SDK for PHP - File scanning using AMaaS (Anti-Malware as a Service) via embedded Node.js gRPC service",
     "type": "library",
     "license": "MIT",
