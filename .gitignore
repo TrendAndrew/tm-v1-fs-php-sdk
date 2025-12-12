@@ -1,0 +1,84 @@
+# Composer
+/vendor/
+composer.lock
+
+# PHPUnit
+.phpunit.cache/
+.phpunit.result.cache
+phpunit.xml.bak
+
+# PHP CS Fixer
+.php-cs-fixer.cache
+.php_cs.cache
+
+# PHPStan
+phpstan.neon.dist
+
+# Code coverage
+/coverage/
+.coverage/
+clover.xml
+coverage.xml
+
+# Node.js (service dependencies)
+service/node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE / Editor
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+.project
+.settings/
+nbproject/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Log files
+*.log
+logs/
+
+# Build artifacts
+/build/
+/dist/
+*.phar
+
+# Cache
+*.cache
+/cache/
+/.cache/
+
+# Temporary files
+*.tmp
+*.temp
+/tmp/
+
+# Test fixtures (generated)
+tests/fixtures/generated/
+
+# Package archives
+*.tar.gz
+*.zip
+
+# Sensitive files
+*.key
+*.pem
+credentials.json
+secrets.json

@@ -1,0 +1,68 @@
+{
+    "name": "trendandrew/filesecurity-sdk",
+    "description": "Trend Micro Vision One File Security SDK for PHP - File scanning using AMaaS (Anti-Malware as a Service) via embedded Node.js gRPC service",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "trend-micro",
+        "antivirus",
+        "malware",
+        "scanning",
+        "security",
+        "file-security",
+        "amaas",
+        "vision-one",
+        "grpc",
+        "virus-scan"
+    ],
+    "homepage": "https://github.com/trendandrew/tm-v1-fs-php-sdk",
+    "support": {
+        "issues": "https://github.com/trendandrew/tm-v1-fs-php-sdk/issues",
+        "source": "https://github.com/trendandrew/tm-v1-fs-php-sdk"
+    },
+    "authors": [
+        {
+            "name": "TrendAndrew",
+            "homepage": "https://github.com/trendandrew"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5 || ^10.0",
+        "phpstan/phpstan": "^1.10",
+        "squizlabs/php_codesniffer": "^3.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "TrendAndrew\\FileSecurity\\": "src/TrendAndrew/FileSecurity/"
+        },
+        "files": [
+            "src/TrendMicroScanner.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "TrendAndrew\\FileSecurity\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "phpstan": "phpstan analyse src/",
+        "cs-check": "phpcs src/ tests/",
+        "cs-fix": "phpcbf src/ tests/",
+        "post-install-cmd": [
+            "@php -r \"if (!is_dir('service/node_modules')) { echo 'Run: cd service && npm install' . PHP_EOL; }\""
+        ],
+        "post-update-cmd": [
+            "@php -r \"if (!is_dir('service/node_modules')) { echo 'Run: cd service && npm install' . PHP_EOL; }\""
+        ]
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
